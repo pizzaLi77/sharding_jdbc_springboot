@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:central.sonatype.com)",
+      "WebFetch(domain:shardingsphere.apache.org)",
+      "WebFetch(domain:mvnrepository.com)",
+      "Bash(./mvnw compile *)"
+    ]
+  }
+}

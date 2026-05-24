@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: sharding_jdbc_springboot
+  datasource:
+    driver-class-name: org.apache.shardingsphere.driver.ShardingSphereDriver
+    url: jdbc:shardingsphere:classpath:sharding.yaml
